@@ -1,0 +1,39 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "RCGJGS2X9L.com.stillapp.biblewithfriends"
+        ],
+        "components": [
+          {
+            "/": "/biblewithfriends/a/invite/*",
+            "comment": "Bible With Friends invites open the app"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "RCGJGS2X9L.com.stillapp.biblewithfriends.b"
+        ],
+        "components": [
+          {
+            "/": "/biblewithfriends/b/invite/*",
+            "comment": "Bible With Friends invites open the app"
+          }
+        ]
+      },
+      {
+        "appIDs": [
+          "RCGJGS2X9L.com.stillapp.biblewithfriends.c"
+        ],
+        "components": [
+          {
+            "/": "/biblewithfriends/c/invite/*",
+            "comment": "Bible With Friends invites open the app"
+          }
+        ]
+      }
+    ]
+  }
+}
